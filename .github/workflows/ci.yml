@@ -73,7 +73,7 @@ jobs:
           echo "Checking REST endpoint /api/products..."
           curl -sf http://localhost:8080/cicd2/api/products | grep "Laptop"
           curl -sf http://localhost:8080/cicd2/api/products | grep "Tablet"
-
+          curl -sf http://localhost:8080/cicd2/api/products | grep "braguitas"
 
   deploy-aws:
     needs: test-war

@@ -5,6 +5,6 @@
 <body>
   <h1>CICD2 Webapp Running</h1>
   Date: <%=new java.util.Date() %>
-  <h2>Tablet Added</h2>
+  <h2>Merry Christmas</h2>
 </body>
 </html>
