@@ -19,7 +19,8 @@ public class ProductResource {
             new Product(1, "Laptop", 999.99),
             new Product(2, "Keyboard", 79.50),
             new Product(3, "Mouse", 39.00),
-            new Product(4, "Tablet", 499.00)
+            new Product(4, "Tablet", 499.00),
+		new Product(, "Braguitas", 287364)
         );
     }
 }
